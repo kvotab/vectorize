@@ -1,10 +1,14 @@
 # Vectorize
 
-Turn a drawing, scan or logo into a smooth SVG in the browser: drop, paste or
-link an image, tune the smoothing, line weight and curves while you watch,
-trace only the black lines of a coloured cartoon, take out the parts you do not
-want, and download the vector file, or a poster to print over many sheets of
-paper. Nothing is uploaded.
+Turn a drawing, scan, photograph or logo into a smooth SVG in the browser:
+drop, paste or link an image and tune the smoothing, the line weight and the
+curves while you watch. Trace everything dark, only the black lines of a
+coloured cartoon, light lines on a dark ground, or every colour, a shape for
+each. Uneven light is evened out, a photographed sheet of paper is put
+straight, and a part of the picture can be cut out. In the vector, take parts
+out, erase, draw what is missing, and change a colour or leave it out. Save it
+as SVG, PNG, PDF or DXF at the size you want, print it, or make a poster over
+many sheets of paper. Nothing is uploaded.
 
 **On the web:** <https://kvotab.se/vectorize.html>
 
